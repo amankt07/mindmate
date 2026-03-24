@@ -1,0 +1,28 @@
+.tools-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.hub-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.tool-btn {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.tool-btn:hover .tool-icon {
+  color: var(--accent-color);
+}
+
+.tool-icon {
+  transition: color 0.3s ease;
+}

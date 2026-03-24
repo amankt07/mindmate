@@ -1,0 +1,181 @@
+.calm-page {
+  padding-bottom: 60px;
+}
+
+/* Hero Section */
+.calm-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  margin-bottom: 24px;
+}
+
+.calm-hero-text {
+  margin-top: 16px;
+}
+
+.calm-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -1px;
+}
+
+.calm-subtitle {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  max-width: 500px;
+  margin: 8px auto 0;
+}
+
+/* Tool Cards Grid */
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.tool-card {
+  padding: 32px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.tool-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.tool-card h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.tool-card p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.tool-card-icon-wrap {
+  width: 72px;
+  height: 72px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 4px 4px 10px var(--shadow-dark), -4px -4px 10px var(--shadow-light);
+}
+
+.tool-start-btn {
+  font-size: 0.9rem;
+  margin-top: auto;
+  padding: 10px 20px;
+}
+
+/* Exercise Modal */
+.exercise-modal {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  border-radius: var(--border-radius-xl);
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+  position: relative;
+  animation: fadeIn 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  min-height: 500px;
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+.exercise-modal h2 { font-size: 2rem; color: var(--text-primary); margin: 0; }
+.exercise-desc { font-size: 1.1rem; color: var(--text-secondary); max-width: 500px; line-height: 1.6; margin: 0; }
+
+.modal-top-bar {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  right: 24px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.icon-btn {
+  background: rgba(255, 255, 255, 0.4);
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 50%;
+  color: var(--text-secondary);
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.05);
+  transition: all 0.2s ease;
+}
+
+.icon-btn:hover { color: var(--accent-color); transform: scale(1.1); background: #fff; }
+
+/* Breathing Orb */
+.breathing-orb-wrap {
+  padding: 40px;
+}
+
+.breathing-orb {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  border: 1px solid var(--glass-border);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  transition: all 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+  background: radial-gradient(circle, rgba(255,255,255,0.4) 0%, transparent 80%);
+  box-shadow: 0 0 40px rgba(99, 102, 241, 0.1);
+}
+
+.orb-count { font-size: 4.5rem; font-weight: 800; color: var(--text-primary); letter-spacing: -2px; }
+.orb-label { font-size: 1.1rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
+
+/* Grounding */
+.grounding-dots { display: flex; gap: 12px; margin: 20px 0; }
+.g-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.1);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.g-dot.filled { background: var(--success-color); transform: scale(1.4); box-shadow: 0 0 15px var(--success-color); }
+
+.grounding-input-row { display: flex; gap: 12px; width: 100%; max-width: 450px; }
+
+/* Sleep relaxation */
+.sleep-modal {
+  background: linear-gradient(180deg, rgba(30, 41, 59, 0.05) 0%, rgba(30, 41, 59, 0.15) 100%);
+}
+
+.sleep-progress-ring { width: 220px; height: 220px; }
+.sleep-part-label { font-size: 1.8rem; letter-spacing: -0.5px; }
+
+@media (max-width: 768px) {
+  .calm-title { font-size: 2rem; }
+  .exercise-modal { padding: 40px 20px; min-height: 450px; }
+  .breathing-orb { width: 180px; height: 180px; }
+  .orb-count { font-size: 3.5rem; }
+}

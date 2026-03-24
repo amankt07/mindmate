@@ -1,0 +1,98 @@
+/* Shared styles for Wellness Modules */
+.page-container {
+  padding-bottom: 60px;
+}
+
+/* Journal Styles */
+.journal-entry-area {
+  padding: 32px;
+}
+
+.journal-textarea {
+  min-height: 200px;
+  resize: vertical;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+}
+
+.entry-date {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  opacity: 0.8;
+}
+
+.journal-text {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--text-primary);
+  opacity: 0.9;
+}
+
+/* Emergency Styles */
+.emergency-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  padding: 0 20px;
+}
+
+.emergency-card {
+  padding: 32px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.emergency-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.emergency-card h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.emergency-card p {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.call-btn {
+  background: var(--danger-color) !important;
+  color: white !important;
+  width: 100%;
+}
+
+.sms-btn {
+  width: 100%;
+}
+
+/* Shared Helpers */
+.p-32 { padding: 32px; }
+.p-24 { padding: 24px; }
+.mt-40 { margin-top: 40px; }
+.mt-32 { margin-top: 32px; }
+.mt-16 { margin-top: 16px; }
+
+@media (max-width: 768px) {
+  .emergency-grid { grid-template-columns: 1fr; }
+  .journal-textarea { min-height: 150px; }
+  .journal-entry-area { padding: 16px; }
+}

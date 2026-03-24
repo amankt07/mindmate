@@ -1,0 +1,66 @@
+.chat-page {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-color);
+  border-radius: var(--border-radius-lg);
+  box-shadow: 10px 10px 20px var(--shadow-dark), -10px -10px 20px var(--shadow-light);
+  overflow: hidden;
+}
+
+.chat-page-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 28px;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.chat-avatar-mini {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+}
+
+.chat-avatar-mini .avatar-composition {
+  width: 56px;
+  height: 56px;
+}
+
+.chat-avatar-mini .head-wrapper {
+  animation: none !important;
+}
+
+.chat-avatar-mini .head-container {
+  width: 56px;
+  height: 56px;
+  box-shadow: 4px 4px 8px var(--shadow-dark), -4px -4px 8px var(--shadow-light);
+}
+
+.chat-page-title {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.chat-page-subtitle {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.online-badge {
+  margin-left: auto;
+  color: var(--success-color);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.chat-page-body {
+  flex: 1;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
